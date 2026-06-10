@@ -1,0 +1,11 @@
+/root/IDEA/MailSort/src/main/java/com/mailsort/MailSortApplication.java
+/root/IDEA/MailSort/src/main/java/com/mailsort/controller/AccountController.java
+/root/IDEA/MailSort/src/main/java/com/mailsort/controller/EmailController.java
+/root/IDEA/MailSort/src/main/java/com/mailsort/entity/Account.java
+/root/IDEA/MailSort/src/main/java/com/mailsort/entity/Email.java
+/root/IDEA/MailSort/src/main/java/com/mailsort/repository/AccountRepository.java
+/root/IDEA/MailSort/src/main/java/com/mailsort/repository/EmailRepository.java
+/root/IDEA/MailSort/src/main/java/com/mailsort/service/ClassificationService.java
+/root/IDEA/MailSort/src/main/java/com/mailsort/service/EncryptionService.java
+/root/IDEA/MailSort/src/main/java/com/mailsort/service/ImapService.java
+/root/IDEA/MailSort/src/main/java/com/mailsort/service/SyncService.java

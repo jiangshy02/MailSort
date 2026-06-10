@@ -1,0 +1,14 @@
+com/mailsort/service/ClassificationService.class
+com/mailsort/entity/Account.class
+com/mailsort/entity/Email.class
+com/mailsort/controller/AccountController.class
+com/mailsort/controller/EmailController.class
+com/mailsort/repository/EmailRepository.class
+com/mailsort/service/SyncService.class
+com/mailsort/service/EncryptionService.class
+com/mailsort/service/ImapService.class
+com/mailsort/repository/AccountRepository.class
+com/mailsort/entity/Account$AccountBuilder.class
+com/mailsort/MailSortApplication.class
+com/mailsort/controller/AccountController$CreateAccountRequest.class
+com/mailsort/entity/Email$EmailBuilder.class
